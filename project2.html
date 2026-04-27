@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Little Cafe</title>
+
+    
+</head>
+
+<body>
+
+    <header>
+        <h1> Welcome to Little Cafe</h1>
+        <p>Eat • Drink • Relax</p>
+    </header>
+
+    <ul>
+
+       <li> <a href="#about">About</a></li>
+        
+        <li><a href="#menu">Menu</a></li>
+         
+        <li><a href="#store">Store Hours</a></li>
+         
+        <li><a href="#contact">Contact</a></li>
+         
+        <li><a href="#review">review</a></li>
+         
+
+    </ul>  
+    
+
+    <img src="cafe.jpg" alt="Cafe Image">
+
+    <!-- ABOUT -->
+    <section id="about">
+        <h2>About Our Cafe</h2>
+        <p>
+            Welcome to Little Cafe! We serve fresh food and beverages in a cozy environment.
+            Our goal is to provide quality service and delicious meals to our customers.
+        </p>
+    </section>
+
+    <!-- MENU -->
+    <section id="menu">
+        <h2>Our Menu</h2>
+
+        <table border="1">
+            <tr>
+                <th colspan="3">Cafe Menu</th>
+            </tr>
+            <tr>
+                <th>Item</th>
+                <th>Quantity</th>
+                <th>Price (₹)</th>
+            </tr>
+            <tr>
+                <td rowspan="2">Food</td>
+                <td>1</td>
+                <td>120</td>
+            </tr>
+            <tr>
+                <td>2</td>
+                <td>180</td>
+            </tr>
+            <tr>
+                <td rowspan="2">Drinks</td>
+                <td>1</td>
+                <td>70</td>
+            </tr>
+            <tr>
+                <td>2</td>
+                <td>130</td>
+            </tr>
+            <tr>
+                <td colspan="3">Water: Free</td>
+            </tr>
+        </table>
+    </section>
+
+    <!-- STORE HOURS -->
+    <section id="store">
+        <h2>Store Hours</h2>
+        <ul>
+            <li>Monday - Friday: 9 AM - 10 PM</li>
+            <li>Saturday: 10 AM - 11 PM</li>
+            <li>Sunday: 10 AM - 8 PM</li>
+        </ul>
+    </section>
+
+
+    <!-- REVIEW / CONTACT FORM -->
+<section id="review">
+    <h2>Customer Review</h2>
+
+    <form action="#" method="post">
+     <fieldset>
+        <legend>please fill review form</legend>
+        <label for="name">Name:</label><br>
+        <input type="text" id="name" name="name" required><br><br>
+
+        <label for="email">Email:</label><br>
+        <input type="email" id="email" name="email" required><br><br>
+
+        <label for="rating">Rating:</label><br>
+        <select id="rating" name="rating">
+            <option value="5">⭐⭐⭐⭐⭐ Excellent</option>
+            <option value="4">⭐⭐⭐⭐ Good</option>
+            <option value="3">⭐⭐⭐ Average</option>
+            <option value="2">⭐⭐ Poor</option>
+            <option value="1">⭐ Bad</option>
+        </select><br><br>
+
+        </fieldset>
+
+        <label for="message">Your Review:</label><br>
+        <textarea id="message" name="message" rows="4" cols="40" placeholder="Write your experience..." required></textarea><br><br>
+
+        <input type="submit" value="Submit Review">
+
+    </form>
+</section>
+
+    <!-- CONTACT -->
+
+
+    <section id="contact">
+        <h2>Contact Us</h2>
+        <p>Email: vikrampatel0232@gmail.com</p>
+        <p>Phone: +91 8871218075</p>
+        <p>Location: Bhopal, Madhya Pradesh</p>
+    </section>
+
+    <footer>
+        <p>© 2026 Little Cafe | All Rights Reserved</p>
+    </footer>
+
+</body>
+</html>
